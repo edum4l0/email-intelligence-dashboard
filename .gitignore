@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+.env/
+
+# Environment variables / secrets
+.env
+
+# Corporate / local data
+data/
+reports/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

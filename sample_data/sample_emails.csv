@@ -1,0 +1,301 @@
+date,sender,subject,day,hour,weekday,subject_length,is_reply,category
+2026-10-01 09:55:00,notifications@example.com,Technical support request,2026-10-01,9,Thursday,25,False,Technical Support
+2026-10-01 11:46:00,customerservice@example.com,Service activation,2026-10-01,11,Thursday,18,False,Operations
+2026-10-01 12:49:00,sales@example.com,Technical support request,2026-10-01,12,Thursday,25,False,Technical Support
+2026-10-01 14:39:00,operations@example.com,RE: Invoice clarification,2026-10-01,14,Thursday,25,True,Billing
+2026-10-01 14:47:00,notifications@example.com,RE: Billing adjustment,2026-10-01,14,Thursday,22,True,Billing
+2026-10-01 19:51:00,finance@example.com,Technical support request,2026-10-01,19,Thursday,25,False,Technical Support
+2026-10-02 08:13:00,billing@example.com,Customer account update,2026-10-02,8,Friday,23,False,Account Management
+2026-10-02 08:56:00,sales@example.com,RE: Service activation,2026-10-02,8,Friday,22,True,Operations
+2026-10-02 08:59:00,sales@example.com,Monthly report,2026-10-02,8,Friday,14,False,Reporting
+2026-10-02 09:17:00,finance@example.com,Service activation,2026-10-02,9,Friday,18,False,Operations
+2026-10-02 12:10:00,finance@example.com,Contract information,2026-10-02,12,Friday,20,False,Account Management
+2026-10-02 13:03:00,operations@example.com,Billing adjustment,2026-10-02,13,Friday,18,False,Billing
+2026-10-02 17:25:00,billing@example.com,RE: Service activation,2026-10-02,17,Friday,22,True,Operations
+2026-10-03 08:38:00,finance@example.com,RE: Billing adjustment,2026-10-03,8,Saturday,22,True,Billing
+2026-10-03 10:25:00,sales@example.com,RE: Pricing request,2026-10-03,10,Saturday,19,True,Pricing
+2026-10-03 11:31:00,support@example.com,RE: Invoice clarification,2026-10-03,11,Saturday,25,True,Billing
+2026-10-03 17:14:00,operations@example.com,Service activation,2026-10-03,17,Saturday,18,False,Operations
+2026-10-03 17:24:00,billing@example.com,RE: Monthly report,2026-10-03,17,Saturday,18,True,Reporting
+2026-10-03 18:23:00,operations@example.com,Customer account update,2026-10-03,18,Saturday,23,False,Account Management
+2026-10-04 08:40:00,billing@example.com,Billing adjustment,2026-10-04,8,Sunday,18,False,Billing
+2026-10-04 09:50:00,sales@example.com,Service activation,2026-10-04,9,Sunday,18,False,Operations
+2026-10-04 11:38:00,operations@example.com,RE: Service activation,2026-10-04,11,Sunday,22,True,Operations
+2026-10-04 13:17:00,customerservice@example.com,Customer account update,2026-10-04,13,Sunday,23,False,Account Management
+2026-10-04 14:54:00,pricing@example.com,Billing adjustment,2026-10-04,14,Sunday,18,False,Billing
+2026-10-04 16:30:00,pricing@example.com,RE: Technical support request,2026-10-04,16,Sunday,29,True,Technical Support
+2026-10-05 08:53:00,billing@example.com,Contract information,2026-10-05,8,Monday,20,False,Account Management
+2026-10-05 08:53:00,pricing@example.com,RE: Invoice clarification,2026-10-05,8,Monday,25,True,Billing
+2026-10-05 09:47:00,operations@example.com,RE: Pricing request,2026-10-05,9,Monday,19,True,Pricing
+2026-10-05 09:48:00,notifications@example.com,Customer account update,2026-10-05,9,Monday,23,False,Account Management
+2026-10-05 11:49:00,sales@example.com,RE: Billing adjustment,2026-10-05,11,Monday,22,True,Billing
+2026-10-05 15:34:00,customerservice@example.com,RE: Pricing request,2026-10-05,15,Monday,19,True,Pricing
+2026-10-05 15:41:00,notifications@example.com,RE: Monthly report,2026-10-05,15,Monday,18,True,Reporting
+2026-10-05 17:55:00,notifications@example.com,Invoice clarification,2026-10-05,17,Monday,21,False,Billing
+2026-10-05 18:57:00,finance@example.com,Technical support request,2026-10-05,18,Monday,25,False,Technical Support
+2026-10-05 19:34:00,customerservice@example.com,RE: Technical support request,2026-10-05,19,Monday,29,True,Technical Support
+2026-10-06 10:07:00,operations@example.com,Billing adjustment,2026-10-06,10,Tuesday,18,False,Billing
+2026-10-06 10:46:00,operations@example.com,Billing adjustment,2026-10-06,10,Tuesday,18,False,Billing
+2026-10-06 11:14:00,sales@example.com,Billing adjustment,2026-10-06,11,Tuesday,18,False,Billing
+2026-10-06 11:20:00,support@example.com,RE: Billing adjustment,2026-10-06,11,Tuesday,22,True,Billing
+2026-10-06 13:54:00,notifications@example.com,RE: Invoice clarification,2026-10-06,13,Tuesday,25,True,Billing
+2026-10-06 14:22:00,pricing@example.com,RE: Billing adjustment,2026-10-06,14,Tuesday,22,True,Billing
+2026-10-06 17:13:00,finance@example.com,RE: Pricing request,2026-10-06,17,Tuesday,19,True,Pricing
+2026-10-06 19:54:00,customerservice@example.com,RE: Customer account update,2026-10-06,19,Tuesday,27,True,Account Management
+2026-10-07 10:12:00,support@example.com,Customer account update,2026-10-07,10,Wednesday,23,False,Account Management
+2026-10-07 12:54:00,billing@example.com,Monthly report,2026-10-07,12,Wednesday,14,False,Reporting
+2026-10-07 13:17:00,finance@example.com,Contract information,2026-10-07,13,Wednesday,20,False,Account Management
+2026-10-07 15:58:00,support@example.com,RE: Contract information,2026-10-07,15,Wednesday,24,True,Account Management
+2026-10-07 17:14:00,finance@example.com,RE: Contract information,2026-10-07,17,Wednesday,24,True,Account Management
+2026-10-07 17:47:00,billing@example.com,Invoice clarification,2026-10-07,17,Wednesday,21,False,Billing
+2026-10-07 18:49:00,pricing@example.com,Service activation,2026-10-07,18,Wednesday,18,False,Operations
+2026-10-07 19:44:00,operations@example.com,Invoice clarification,2026-10-07,19,Wednesday,21,False,Billing
+2026-10-07 19:57:00,pricing@example.com,Monthly report,2026-10-07,19,Wednesday,14,False,Reporting
+2026-10-08 09:40:00,notifications@example.com,Technical support request,2026-10-08,9,Thursday,25,False,Technical Support
+2026-10-08 10:14:00,operations@example.com,RE: Invoice clarification,2026-10-08,10,Thursday,25,True,Billing
+2026-10-08 11:27:00,sales@example.com,Technical support request,2026-10-08,11,Thursday,25,False,Technical Support
+2026-10-08 14:08:00,finance@example.com,Contract information,2026-10-08,14,Thursday,20,False,Account Management
+2026-10-08 19:25:00,customerservice@example.com,Pricing request,2026-10-08,19,Thursday,15,False,Pricing
+2026-10-09 14:11:00,finance@example.com,RE: Pricing request,2026-10-09,14,Friday,19,True,Pricing
+2026-10-09 18:26:00,customerservice@example.com,Invoice clarification,2026-10-09,18,Friday,21,False,Billing
+2026-10-10 08:18:00,billing@example.com,Invoice clarification,2026-10-10,8,Saturday,21,False,Billing
+2026-10-10 10:33:00,support@example.com,Billing adjustment,2026-10-10,10,Saturday,18,False,Billing
+2026-10-10 14:04:00,sales@example.com,Contract information,2026-10-10,14,Saturday,20,False,Account Management
+2026-10-10 14:34:00,notifications@example.com,RE: Contract information,2026-10-10,14,Saturday,24,True,Account Management
+2026-10-10 15:46:00,sales@example.com,RE: Billing adjustment,2026-10-10,15,Saturday,22,True,Billing
+2026-10-10 17:30:00,finance@example.com,Customer account update,2026-10-10,17,Saturday,23,False,Account Management
+2026-10-11 09:05:00,operations@example.com,Billing adjustment,2026-10-11,9,Sunday,18,False,Billing
+2026-10-11 09:53:00,billing@example.com,Technical support request,2026-10-11,9,Sunday,25,False,Technical Support
+2026-10-11 12:22:00,pricing@example.com,Customer account update,2026-10-11,12,Sunday,23,False,Account Management
+2026-10-11 12:26:00,notifications@example.com,RE: Contract information,2026-10-11,12,Sunday,24,True,Account Management
+2026-10-11 14:58:00,billing@example.com,Technical support request,2026-10-11,14,Sunday,25,False,Technical Support
+2026-10-11 18:28:00,pricing@example.com,Billing adjustment,2026-10-11,18,Sunday,18,False,Billing
+2026-10-11 18:55:00,operations@example.com,Contract information,2026-10-11,18,Sunday,20,False,Account Management
+2026-10-11 19:39:00,sales@example.com,Pricing request,2026-10-11,19,Sunday,15,False,Pricing
+2026-10-12 08:38:00,operations@example.com,Invoice clarification,2026-10-12,8,Monday,21,False,Billing
+2026-10-12 08:42:00,finance@example.com,RE: Pricing request,2026-10-12,8,Monday,19,True,Pricing
+2026-10-12 10:21:00,support@example.com,RE: Contract information,2026-10-12,10,Monday,24,True,Account Management
+2026-10-12 17:42:00,finance@example.com,Invoice clarification,2026-10-12,17,Monday,21,False,Billing
+2026-10-12 19:44:00,operations@example.com,RE: Contract information,2026-10-12,19,Monday,24,True,Account Management
+2026-10-13 07:39:00,customerservice@example.com,RE: Technical support request,2026-10-13,7,Tuesday,29,True,Technical Support
+2026-10-13 08:06:00,notifications@example.com,RE: Billing adjustment,2026-10-13,8,Tuesday,22,True,Billing
+2026-10-13 12:43:00,sales@example.com,Contract information,2026-10-13,12,Tuesday,20,False,Account Management
+2026-10-14 07:37:00,billing@example.com,Pricing request,2026-10-14,7,Wednesday,15,False,Pricing
+2026-10-14 14:20:00,notifications@example.com,Monthly report,2026-10-14,14,Wednesday,14,False,Reporting
+2026-10-14 16:56:00,customerservice@example.com,RE: Monthly report,2026-10-14,16,Wednesday,18,True,Reporting
+2026-10-14 17:13:00,support@example.com,Service activation,2026-10-14,17,Wednesday,18,False,Operations
+2026-10-14 17:40:00,sales@example.com,Service activation,2026-10-14,17,Wednesday,18,False,Operations
+2026-10-14 19:08:00,pricing@example.com,RE: Service activation,2026-10-14,19,Wednesday,22,True,Operations
+2026-10-15 07:51:00,pricing@example.com,Monthly report,2026-10-15,7,Thursday,14,False,Reporting
+2026-10-15 08:29:00,support@example.com,Invoice clarification,2026-10-15,8,Thursday,21,False,Billing
+2026-10-15 08:57:00,pricing@example.com,Pricing request,2026-10-15,8,Thursday,15,False,Pricing
+2026-10-15 17:04:00,operations@example.com,Pricing request,2026-10-15,17,Thursday,15,False,Pricing
+2026-10-15 18:05:00,pricing@example.com,Billing adjustment,2026-10-15,18,Thursday,18,False,Billing
+2026-10-16 07:15:00,customerservice@example.com,RE: Invoice clarification,2026-10-16,7,Friday,25,True,Billing
+2026-10-16 08:09:00,support@example.com,RE: Service activation,2026-10-16,8,Friday,22,True,Operations
+2026-10-16 09:35:00,notifications@example.com,RE: Invoice clarification,2026-10-16,9,Friday,25,True,Billing
+2026-10-16 09:50:00,operations@example.com,RE: Customer account update,2026-10-16,9,Friday,27,True,Account Management
+2026-10-16 11:07:00,customerservice@example.com,RE: Pricing request,2026-10-16,11,Friday,19,True,Pricing
+2026-10-16 14:39:00,operations@example.com,Invoice clarification,2026-10-16,14,Friday,21,False,Billing
+2026-10-16 16:20:00,billing@example.com,RE: Pricing request,2026-10-16,16,Friday,19,True,Pricing
+2026-10-16 19:29:00,customerservice@example.com,RE: Billing adjustment,2026-10-16,19,Friday,22,True,Billing
+2026-10-17 07:45:00,operations@example.com,RE: Billing adjustment,2026-10-17,7,Saturday,22,True,Billing
+2026-10-17 14:07:00,pricing@example.com,Invoice clarification,2026-10-17,14,Saturday,21,False,Billing
+2026-10-17 19:50:00,operations@example.com,Customer account update,2026-10-17,19,Saturday,23,False,Account Management
+2026-10-18 07:03:00,support@example.com,Service activation,2026-10-18,7,Sunday,18,False,Operations
+2026-10-18 09:13:00,notifications@example.com,RE: Monthly report,2026-10-18,9,Sunday,18,True,Reporting
+2026-10-18 09:37:00,customerservice@example.com,Billing adjustment,2026-10-18,9,Sunday,18,False,Billing
+2026-10-18 10:48:00,pricing@example.com,RE: Invoice clarification,2026-10-18,10,Sunday,25,True,Billing
+2026-10-18 11:16:00,operations@example.com,RE: Customer account update,2026-10-18,11,Sunday,27,True,Account Management
+2026-10-18 16:03:00,sales@example.com,Monthly report,2026-10-18,16,Sunday,14,False,Reporting
+2026-10-18 17:44:00,billing@example.com,Customer account update,2026-10-18,17,Sunday,23,False,Account Management
+2026-10-18 18:37:00,operations@example.com,Service activation,2026-10-18,18,Sunday,18,False,Operations
+2026-10-18 19:53:00,pricing@example.com,RE: Billing adjustment,2026-10-18,19,Sunday,22,True,Billing
+2026-10-19 08:48:00,support@example.com,RE: Technical support request,2026-10-19,8,Monday,29,True,Technical Support
+2026-10-19 10:23:00,support@example.com,RE: Technical support request,2026-10-19,10,Monday,29,True,Technical Support
+2026-10-19 11:46:00,support@example.com,RE: Technical support request,2026-10-19,11,Monday,29,True,Technical Support
+2026-10-19 13:44:00,sales@example.com,RE: Contract information,2026-10-19,13,Monday,24,True,Account Management
+2026-10-19 14:56:00,operations@example.com,RE: Contract information,2026-10-19,14,Monday,24,True,Account Management
+2026-10-19 17:34:00,finance@example.com,RE: Technical support request,2026-10-19,17,Monday,29,True,Technical Support
+2026-10-19 17:43:00,sales@example.com,Contract information,2026-10-19,17,Monday,20,False,Account Management
+2026-10-19 18:18:00,operations@example.com,RE: Contract information,2026-10-19,18,Monday,24,True,Account Management
+2026-10-20 08:37:00,notifications@example.com,Pricing request,2026-10-20,8,Tuesday,15,False,Pricing
+2026-10-20 10:24:00,notifications@example.com,RE: Contract information,2026-10-20,10,Tuesday,24,True,Account Management
+2026-10-20 15:19:00,sales@example.com,RE: Billing adjustment,2026-10-20,15,Tuesday,22,True,Billing
+2026-10-20 15:24:00,pricing@example.com,Monthly report,2026-10-20,15,Tuesday,14,False,Reporting
+2026-10-20 16:39:00,pricing@example.com,Pricing request,2026-10-20,16,Tuesday,15,False,Pricing
+2026-10-20 19:28:00,support@example.com,Pricing request,2026-10-20,19,Tuesday,15,False,Pricing
+2026-10-21 08:47:00,customerservice@example.com,RE: Technical support request,2026-10-21,8,Wednesday,29,True,Technical Support
+2026-10-21 09:31:00,sales@example.com,RE: Customer account update,2026-10-21,9,Wednesday,27,True,Account Management
+2026-10-21 10:53:00,customerservice@example.com,RE: Invoice clarification,2026-10-21,10,Wednesday,25,True,Billing
+2026-10-21 15:05:00,notifications@example.com,RE: Technical support request,2026-10-21,15,Wednesday,29,True,Technical Support
+2026-10-21 16:09:00,finance@example.com,RE: Invoice clarification,2026-10-21,16,Wednesday,25,True,Billing
+2026-10-21 16:30:00,customerservice@example.com,Technical support request,2026-10-21,16,Wednesday,25,False,Technical Support
+2026-10-21 19:03:00,notifications@example.com,RE: Service activation,2026-10-21,19,Wednesday,22,True,Operations
+2026-10-21 19:36:00,support@example.com,Invoice clarification,2026-10-21,19,Wednesday,21,False,Billing
+2026-10-22 11:56:00,operations@example.com,Service activation,2026-10-22,11,Thursday,18,False,Operations
+2026-10-22 15:29:00,notifications@example.com,RE: Billing adjustment,2026-10-22,15,Thursday,22,True,Billing
+2026-10-22 16:44:00,finance@example.com,Billing adjustment,2026-10-22,16,Thursday,18,False,Billing
+2026-10-22 19:10:00,pricing@example.com,Invoice clarification,2026-10-22,19,Thursday,21,False,Billing
+2026-10-23 11:41:00,pricing@example.com,RE: Billing adjustment,2026-10-23,11,Friday,22,True,Billing
+2026-10-23 11:52:00,operations@example.com,RE: Customer account update,2026-10-23,11,Friday,27,True,Account Management
+2026-10-23 17:32:00,finance@example.com,Billing adjustment,2026-10-23,17,Friday,18,False,Billing
+2026-10-23 19:04:00,pricing@example.com,RE: Monthly report,2026-10-23,19,Friday,18,True,Reporting
+2026-10-24 08:43:00,finance@example.com,Monthly report,2026-10-24,8,Saturday,14,False,Reporting
+2026-10-24 09:38:00,support@example.com,Invoice clarification,2026-10-24,9,Saturday,21,False,Billing
+2026-10-24 10:08:00,billing@example.com,RE: Contract information,2026-10-24,10,Saturday,24,True,Account Management
+2026-10-24 11:10:00,sales@example.com,Contract information,2026-10-24,11,Saturday,20,False,Account Management
+2026-10-24 13:04:00,pricing@example.com,Monthly report,2026-10-24,13,Saturday,14,False,Reporting
+2026-10-24 15:59:00,pricing@example.com,Invoice clarification,2026-10-24,15,Saturday,21,False,Billing
+2026-10-24 19:08:00,finance@example.com,Pricing request,2026-10-24,19,Saturday,15,False,Pricing
+2026-10-24 19:55:00,operations@example.com,Pricing request,2026-10-24,19,Saturday,15,False,Pricing
+2026-10-25 07:24:00,customerservice@example.com,Service activation,2026-10-25,7,Sunday,18,False,Operations
+2026-10-25 07:54:00,customerservice@example.com,RE: Contract information,2026-10-25,7,Sunday,24,True,Account Management
+2026-10-25 08:23:00,pricing@example.com,RE: Customer account update,2026-10-25,8,Sunday,27,True,Account Management
+2026-10-25 13:29:00,sales@example.com,RE: Monthly report,2026-10-25,13,Sunday,18,True,Reporting
+2026-10-25 13:49:00,billing@example.com,Monthly report,2026-10-25,13,Sunday,14,False,Reporting
+2026-10-25 14:23:00,support@example.com,Billing adjustment,2026-10-25,14,Sunday,18,False,Billing
+2026-10-25 15:33:00,operations@example.com,Billing adjustment,2026-10-25,15,Sunday,18,False,Billing
+2026-10-25 16:33:00,notifications@example.com,Service activation,2026-10-25,16,Sunday,18,False,Operations
+2026-10-25 19:37:00,notifications@example.com,Pricing request,2026-10-25,19,Sunday,15,False,Pricing
+2026-10-26 08:56:00,billing@example.com,Customer account update,2026-10-26,8,Monday,23,False,Account Management
+2026-10-26 12:17:00,sales@example.com,Invoice clarification,2026-10-26,12,Monday,21,False,Billing
+2026-10-26 13:46:00,finance@example.com,RE: Invoice clarification,2026-10-26,13,Monday,25,True,Billing
+2026-10-26 15:53:00,operations@example.com,RE: Pricing request,2026-10-26,15,Monday,19,True,Pricing
+2026-10-26 16:36:00,notifications@example.com,RE: Pricing request,2026-10-26,16,Monday,19,True,Pricing
+2026-10-26 17:29:00,operations@example.com,RE: Technical support request,2026-10-26,17,Monday,29,True,Technical Support
+2026-10-26 18:12:00,operations@example.com,Invoice clarification,2026-10-26,18,Monday,21,False,Billing
+2026-10-27 07:11:00,notifications@example.com,Monthly report,2026-10-27,7,Tuesday,14,False,Reporting
+2026-10-27 07:12:00,customerservice@example.com,Monthly report,2026-10-27,7,Tuesday,14,False,Reporting
+2026-10-27 12:43:00,sales@example.com,Customer account update,2026-10-27,12,Tuesday,23,False,Account Management
+2026-10-27 17:06:00,sales@example.com,Contract information,2026-10-27,17,Tuesday,20,False,Account Management
+2026-10-27 17:09:00,sales@example.com,Invoice clarification,2026-10-27,17,Tuesday,21,False,Billing
+2026-10-28 07:29:00,notifications@example.com,Invoice clarification,2026-10-28,7,Wednesday,21,False,Billing
+2026-10-28 07:39:00,notifications@example.com,RE: Monthly report,2026-10-28,7,Wednesday,18,True,Reporting
+2026-10-28 08:58:00,finance@example.com,Customer account update,2026-10-28,8,Wednesday,23,False,Account Management
+2026-10-28 09:17:00,pricing@example.com,RE: Contract information,2026-10-28,9,Wednesday,24,True,Account Management
+2026-10-28 14:01:00,notifications@example.com,RE: Billing adjustment,2026-10-28,14,Wednesday,22,True,Billing
+2026-10-28 14:56:00,customerservice@example.com,Customer account update,2026-10-28,14,Wednesday,23,False,Account Management
+2026-10-28 16:32:00,operations@example.com,RE: Invoice clarification,2026-10-28,16,Wednesday,25,True,Billing
+2026-10-28 18:20:00,operations@example.com,RE: Service activation,2026-10-28,18,Wednesday,22,True,Operations
+2026-10-28 18:35:00,customerservice@example.com,RE: Monthly report,2026-10-28,18,Wednesday,18,True,Reporting
+2026-10-28 19:37:00,customerservice@example.com,Monthly report,2026-10-28,19,Wednesday,14,False,Reporting
+2026-10-29 08:29:00,sales@example.com,Service activation,2026-10-29,8,Thursday,18,False,Operations
+2026-10-29 08:45:00,finance@example.com,RE: Service activation,2026-10-29,8,Thursday,22,True,Operations
+2026-10-29 09:44:00,billing@example.com,Service activation,2026-10-29,9,Thursday,18,False,Operations
+2026-10-29 10:34:00,customerservice@example.com,RE: Customer account update,2026-10-29,10,Thursday,27,True,Account Management
+2026-10-29 15:33:00,sales@example.com,RE: Technical support request,2026-10-29,15,Thursday,29,True,Technical Support
+2026-10-29 16:00:00,operations@example.com,RE: Invoice clarification,2026-10-29,16,Thursday,25,True,Billing
+2026-10-29 16:52:00,customerservice@example.com,Billing adjustment,2026-10-29,16,Thursday,18,False,Billing
+2026-10-29 17:27:00,notifications@example.com,Contract information,2026-10-29,17,Thursday,20,False,Account Management
+2026-10-29 18:38:00,operations@example.com,RE: Contract information,2026-10-29,18,Thursday,24,True,Account Management
+2026-10-29 19:23:00,operations@example.com,Invoice clarification,2026-10-29,19,Thursday,21,False,Billing
+2026-10-29 19:55:00,billing@example.com,RE: Invoice clarification,2026-10-29,19,Thursday,25,True,Billing
+2026-10-30 11:42:00,customerservice@example.com,Pricing request,2026-10-30,11,Friday,15,False,Pricing
+2026-10-30 12:43:00,finance@example.com,Service activation,2026-10-30,12,Friday,18,False,Operations
+2026-10-30 12:55:00,operations@example.com,Customer account update,2026-10-30,12,Friday,23,False,Account Management
+2026-10-30 14:02:00,sales@example.com,RE: Pricing request,2026-10-30,14,Friday,19,True,Pricing
+2026-10-30 15:07:00,sales@example.com,RE: Billing adjustment,2026-10-30,15,Friday,22,True,Billing
+2026-10-30 16:35:00,operations@example.com,Pricing request,2026-10-30,16,Friday,15,False,Pricing
+2026-10-30 18:03:00,finance@example.com,RE: Invoice clarification,2026-10-30,18,Friday,25,True,Billing
+2026-10-31 07:22:00,notifications@example.com,Service activation,2026-10-31,7,Saturday,18,False,Operations
+2026-10-31 07:47:00,finance@example.com,Pricing request,2026-10-31,7,Saturday,15,False,Pricing
+2026-10-31 10:29:00,support@example.com,RE: Technical support request,2026-10-31,10,Saturday,29,True,Technical Support
+2026-10-31 10:55:00,support@example.com,Billing adjustment,2026-10-31,10,Saturday,18,False,Billing
+2026-10-31 14:28:00,billing@example.com,RE: Monthly report,2026-10-31,14,Saturday,18,True,Reporting
+2026-10-31 18:53:00,customerservice@example.com,Technical support request,2026-10-31,18,Saturday,25,False,Technical Support
+2026-10-31 19:18:00,customerservice@example.com,Monthly report,2026-10-31,19,Saturday,14,False,Reporting
+2026-11-01 07:08:00,customerservice@example.com,Monthly report,2026-11-01,7,Sunday,14,False,Reporting
+2026-11-01 08:27:00,customerservice@example.com,Monthly report,2026-11-01,8,Sunday,14,False,Reporting
+2026-11-01 16:09:00,sales@example.com,Customer account update,2026-11-01,16,Sunday,23,False,Account Management
+2026-11-01 18:18:00,customerservice@example.com,Service activation,2026-11-01,18,Sunday,18,False,Operations
+2026-11-01 18:58:00,pricing@example.com,RE: Contract information,2026-11-01,18,Sunday,24,True,Account Management
+2026-11-02 10:17:00,support@example.com,RE: Contract information,2026-11-02,10,Monday,24,True,Account Management
+2026-11-02 11:08:00,operations@example.com,Monthly report,2026-11-02,11,Monday,14,False,Reporting
+2026-11-02 15:31:00,billing@example.com,RE: Contract information,2026-11-02,15,Monday,24,True,Account Management
+2026-11-02 17:11:00,customerservice@example.com,RE: Pricing request,2026-11-02,17,Monday,19,True,Pricing
+2026-11-02 19:11:00,sales@example.com,Invoice clarification,2026-11-02,19,Monday,21,False,Billing
+2026-11-03 08:25:00,operations@example.com,Service activation,2026-11-03,8,Tuesday,18,False,Operations
+2026-11-03 11:35:00,pricing@example.com,Pricing request,2026-11-03,11,Tuesday,15,False,Pricing
+2026-11-03 13:28:00,notifications@example.com,RE: Contract information,2026-11-03,13,Tuesday,24,True,Account Management
+2026-11-03 15:12:00,support@example.com,RE: Monthly report,2026-11-03,15,Tuesday,18,True,Reporting
+2026-11-04 07:39:00,sales@example.com,RE: Invoice clarification,2026-11-04,7,Wednesday,25,True,Billing
+2026-11-04 12:33:00,sales@example.com,Service activation,2026-11-04,12,Wednesday,18,False,Operations
+2026-11-04 12:52:00,customerservice@example.com,Technical support request,2026-11-04,12,Wednesday,25,False,Technical Support
+2026-11-04 18:14:00,billing@example.com,RE: Monthly report,2026-11-04,18,Wednesday,18,True,Reporting
+2026-11-04 18:47:00,sales@example.com,Customer account update,2026-11-04,18,Wednesday,23,False,Account Management
+2026-11-04 19:59:00,customerservice@example.com,Pricing request,2026-11-04,19,Wednesday,15,False,Pricing
+2026-11-05 07:29:00,finance@example.com,RE: Invoice clarification,2026-11-05,7,Thursday,25,True,Billing
+2026-11-05 09:12:00,notifications@example.com,Billing adjustment,2026-11-05,9,Thursday,18,False,Billing
+2026-11-05 09:16:00,operations@example.com,Billing adjustment,2026-11-05,9,Thursday,18,False,Billing
+2026-11-05 09:17:00,finance@example.com,Service activation,2026-11-05,9,Thursday,18,False,Operations
+2026-11-05 10:45:00,sales@example.com,RE: Billing adjustment,2026-11-05,10,Thursday,22,True,Billing
+2026-11-05 12:05:00,pricing@example.com,RE: Billing adjustment,2026-11-05,12,Thursday,22,True,Billing
+2026-11-05 12:07:00,notifications@example.com,Service activation,2026-11-05,12,Thursday,18,False,Operations
+2026-11-05 15:16:00,notifications@example.com,Billing adjustment,2026-11-05,15,Thursday,18,False,Billing
+2026-11-05 19:52:00,sales@example.com,Pricing request,2026-11-05,19,Thursday,15,False,Pricing
+2026-11-06 07:48:00,customerservice@example.com,Technical support request,2026-11-06,7,Friday,25,False,Technical Support
+2026-11-06 12:36:00,sales@example.com,Service activation,2026-11-06,12,Friday,18,False,Operations
+2026-11-06 13:14:00,customerservice@example.com,RE: Billing adjustment,2026-11-06,13,Friday,22,True,Billing
+2026-11-06 13:45:00,notifications@example.com,RE: Billing adjustment,2026-11-06,13,Friday,22,True,Billing
+2026-11-06 16:30:00,notifications@example.com,Customer account update,2026-11-06,16,Friday,23,False,Account Management
+2026-11-06 17:43:00,sales@example.com,RE: Pricing request,2026-11-06,17,Friday,19,True,Pricing
+2026-11-06 19:02:00,finance@example.com,Monthly report,2026-11-06,19,Friday,14,False,Reporting
+2026-11-07 10:00:00,billing@example.com,Invoice clarification,2026-11-07,10,Saturday,21,False,Billing
+2026-11-07 10:52:00,support@example.com,RE: Customer account update,2026-11-07,10,Saturday,27,True,Account Management
+2026-11-07 11:40:00,customerservice@example.com,Billing adjustment,2026-11-07,11,Saturday,18,False,Billing
+2026-11-07 15:09:00,sales@example.com,RE: Billing adjustment,2026-11-07,15,Saturday,22,True,Billing
+2026-11-07 18:48:00,finance@example.com,RE: Monthly report,2026-11-07,18,Saturday,18,True,Reporting
+2026-11-08 07:17:00,sales@example.com,Technical support request,2026-11-08,7,Sunday,25,False,Technical Support
+2026-11-08 08:24:00,customerservice@example.com,Billing adjustment,2026-11-08,8,Sunday,18,False,Billing
+2026-11-08 09:55:00,customerservice@example.com,RE: Service activation,2026-11-08,9,Sunday,22,True,Operations
+2026-11-08 17:10:00,notifications@example.com,RE: Customer account update,2026-11-08,17,Sunday,27,True,Account Management
+2026-11-08 18:31:00,operations@example.com,Service activation,2026-11-08,18,Sunday,18,False,Operations
+2026-11-08 19:22:00,sales@example.com,Customer account update,2026-11-08,19,Sunday,23,False,Account Management
+2026-11-09 07:46:00,billing@example.com,Service activation,2026-11-09,7,Monday,18,False,Operations
+2026-11-09 08:26:00,operations@example.com,Monthly report,2026-11-09,8,Monday,14,False,Reporting
+2026-11-09 10:41:00,customerservice@example.com,Invoice clarification,2026-11-09,10,Monday,21,False,Billing
+2026-11-09 18:09:00,support@example.com,Customer account update,2026-11-09,18,Monday,23,False,Account Management
+2026-11-09 19:41:00,sales@example.com,Pricing request,2026-11-09,19,Monday,15,False,Pricing
+2026-11-09 19:58:00,sales@example.com,Contract information,2026-11-09,19,Monday,20,False,Account Management
+2026-11-10 08:01:00,support@example.com,RE: Service activation,2026-11-10,8,Tuesday,22,True,Operations
+2026-11-10 11:49:00,sales@example.com,Contract information,2026-11-10,11,Tuesday,20,False,Account Management
+2026-11-10 14:48:00,support@example.com,RE: Pricing request,2026-11-10,14,Tuesday,19,True,Pricing
+2026-11-10 15:36:00,sales@example.com,Customer account update,2026-11-10,15,Tuesday,23,False,Account Management
+2026-11-10 15:38:00,support@example.com,RE: Customer account update,2026-11-10,15,Tuesday,27,True,Account Management
+2026-11-10 16:56:00,pricing@example.com,Monthly report,2026-11-10,16,Tuesday,14,False,Reporting
+2026-11-10 17:21:00,notifications@example.com,RE: Invoice clarification,2026-11-10,17,Tuesday,25,True,Billing
+2026-11-10 19:31:00,sales@example.com,Invoice clarification,2026-11-10,19,Tuesday,21,False,Billing
+2026-11-11 08:11:00,customerservice@example.com,Contract information,2026-11-11,8,Wednesday,20,False,Account Management
+2026-11-11 09:58:00,pricing@example.com,Service activation,2026-11-11,9,Wednesday,18,False,Operations
+2026-11-11 17:27:00,sales@example.com,RE: Monthly report,2026-11-11,17,Wednesday,18,True,Reporting
+2026-11-11 18:00:00,operations@example.com,Invoice clarification,2026-11-11,18,Wednesday,21,False,Billing
+2026-11-12 08:18:00,operations@example.com,RE: Monthly report,2026-11-12,8,Thursday,18,True,Reporting
+2026-11-12 08:26:00,notifications@example.com,Monthly report,2026-11-12,8,Thursday,14,False,Reporting
+2026-11-12 08:36:00,sales@example.com,Customer account update,2026-11-12,8,Thursday,23,False,Account Management
+2026-11-12 08:56:00,pricing@example.com,RE: Technical support request,2026-11-12,8,Thursday,29,True,Technical Support
+2026-11-12 11:23:00,customerservice@example.com,Technical support request,2026-11-12,11,Thursday,25,False,Technical Support
+2026-11-12 12:56:00,support@example.com,Technical support request,2026-11-12,12,Thursday,25,False,Technical Support
+2026-11-12 16:23:00,finance@example.com,Contract information,2026-11-12,16,Thursday,20,False,Account Management
+2026-11-12 17:19:00,pricing@example.com,RE: Contract information,2026-11-12,17,Thursday,24,True,Account Management
+2026-11-12 18:20:00,support@example.com,RE: Customer account update,2026-11-12,18,Thursday,27,True,Account Management
+2026-11-12 18:51:00,pricing@example.com,RE: Customer account update,2026-11-12,18,Thursday,27,True,Account Management
+2026-11-13 10:32:00,support@example.com,Contract information,2026-11-13,10,Friday,20,False,Account Management
+2026-11-13 10:42:00,notifications@example.com,RE: Invoice clarification,2026-11-13,10,Friday,25,True,Billing
+2026-11-13 11:14:00,billing@example.com,RE: Customer account update,2026-11-13,11,Friday,27,True,Account Management
+2026-11-13 15:24:00,customerservice@example.com,Monthly report,2026-11-13,15,Friday,14,False,Reporting
+2026-11-13 15:48:00,finance@example.com,Service activation,2026-11-13,15,Friday,18,False,Operations
+2026-11-13 16:37:00,sales@example.com,Pricing request,2026-11-13,16,Friday,15,False,Pricing
+2026-11-13 16:41:00,finance@example.com,Monthly report,2026-11-13,16,Friday,14,False,Reporting
+2026-11-13 18:57:00,sales@example.com,Technical support request,2026-11-13,18,Friday,25,False,Technical Support
+2026-11-13 19:46:00,billing@example.com,Technical support request,2026-11-13,19,Friday,25,False,Technical Support
+2026-11-14 09:45:00,notifications@example.com,RE: Customer account update,2026-11-14,9,Saturday,27,True,Account Management
+2026-11-14 11:41:00,billing@example.com,RE: Billing adjustment,2026-11-14,11,Saturday,22,True,Billing
+2026-11-14 14:40:00,pricing@example.com,Technical support request,2026-11-14,14,Saturday,25,False,Technical Support
+2026-11-14 14:41:00,billing@example.com,Contract information,2026-11-14,14,Saturday,20,False,Account Management
+2026-11-15 09:19:00,pricing@example.com,Pricing request,2026-11-15,9,Sunday,15,False,Pricing
+2026-11-15 09:27:00,sales@example.com,Technical support request,2026-11-15,9,Sunday,25,False,Technical Support
+2026-11-15 11:25:00,customerservice@example.com,Monthly report,2026-11-15,11,Sunday,14,False,Reporting
+2026-11-15 17:21:00,sales@example.com,RE: Technical support request,2026-11-15,17,Sunday,29,True,Technical Support
+2026-11-15 18:24:00,support@example.com,RE: Contract information,2026-11-15,18,Sunday,24,True,Account Management
+2026-11-15 19:24:00,support@example.com,Billing adjustment,2026-11-15,19,Sunday,18,False,Billing
